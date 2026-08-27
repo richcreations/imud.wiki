@@ -2,6 +2,7 @@
 
 **Validating hardware**
 - [The process](Validating-a-driver)
+- [FAQ](FAQ)
 
 *Inertial*
 - [LSM6DSO / DSOX](Validating-LSM6DSO)
