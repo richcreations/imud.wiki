@@ -69,8 +69,7 @@ part.
 
 Clearing that flag needs one person with the hardware, about ten minutes, and
 `imud-imutest --all`, which writes a Markdown report to attach to an issue.
-There is a worked walkthrough for the MPU-925x family
-[MPU-925x walkthrough](Validating-MPU-925x)
-that generalises to any part.
+The [validation guide](Validating-a-driver) covers the process, with a page
+for each experimental part.
 
 That is the main way the supported-parts list grows.

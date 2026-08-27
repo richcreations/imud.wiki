@@ -2,8 +2,17 @@
 
 **Validating hardware**
 - [The process](Validating-a-driver)
-- [Page template](Hardware-page-template)
-- [MPU-925x (worked example)](Validating-MPU-925x)
+
+*Inertial*
+- [LSM6DSO / DSOX](Validating-LSM6DSO)
+- [ICM-42688-P](Validating-ICM-42688-P)
+- [ICM-20948](Validating-ICM-20948)
+- [MPU-9250 / 9255](Validating-MPU-925x)
+
+*Magnetometers*
+- [LIS3MDL](Validating-LIS3MDL)
+- [LIS2MDL](Validating-LIS2MDL)
+- [RM3100](Validating-RM3100)
 
 **Documentation**
 - [Manual](https://github.com/richcreations/imud/blob/main/docs/manual.md)
