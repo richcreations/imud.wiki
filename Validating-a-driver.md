@@ -16,7 +16,7 @@ report from real silicon can.**
 
 This page is the process, which is the same for every part. The wiring, the
 I²C address and the part-specific traps live on a per-part page — see
-[MPU-925x](https://github.com/richcreations/imud/blob/main/docs/validating-mpu925x.md)
+[MPU-925x](Validating-MPU-925x)
 for a worked example, and [Hardware page template](Hardware-page-template) if
 you are writing up a new one.
 

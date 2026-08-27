@@ -70,7 +70,7 @@ part.
 Clearing that flag needs one person with the hardware, about ten minutes, and
 `imud-imutest --all`, which writes a Markdown report to attach to an issue.
 There is a worked walkthrough for the MPU-925x family
-[in the repository](https://github.com/richcreations/imud/blob/main/docs/validating-mpu925x.md)
+[MPU-925x walkthrough](Validating-MPU-925x)
 that generalises to any part.
 
 That is the main way the supported-parts list grows.

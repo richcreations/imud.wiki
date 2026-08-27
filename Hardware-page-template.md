@@ -9,7 +9,7 @@ for every part: stopping the daemon, the four phases, reading the result,
 posting the report. **Do not repeat it here.** This page is only the things
 that are specific to your board.
 
-The [MPU-925x guide](https://github.com/richcreations/imud/blob/main/docs/validating-mpu925x.md)
+The [MPU-925x guide](Validating-MPU-925x)
 is a filled-in example of all of this.
 
 ---

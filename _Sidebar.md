@@ -3,7 +3,7 @@
 **Validating hardware**
 - [The process](Validating-a-driver)
 - [Page template](Hardware-page-template)
-- [MPU-925x (worked example)](https://github.com/richcreations/imud/blob/main/docs/validating-mpu925x.md)
+- [MPU-925x (worked example)](Validating-MPU-925x)
 
 **Documentation**
 - [Manual](https://github.com/richcreations/imud/blob/main/docs/manual.md)
