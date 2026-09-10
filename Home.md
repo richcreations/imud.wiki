@@ -49,8 +49,9 @@ The things a release should *not* pin:
 
 - **[FAQ](FAQ)** — the questions that come up repeatedly, and the traps that
   look like bugs.
-- **Hardware notes** — wiring a particular breakout, mounting, which header
-  pin. Benefits from photos and from being edited when someone learns
+- **[Wiring](Wiring)** and **[breakout boards](Wiring-boards)** — which header
+  pin, which pad on your board, and which of a part's output pins is the one
+  imud waits on. Benefits from photos and from being edited when someone learns
   something, neither of which suits a versioned document.
 - **Your own install notes.** If you get imud running on hardware nobody has
   tried, a page here is welcome and does not need a pull request.

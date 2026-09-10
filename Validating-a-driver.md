@@ -76,25 +76,12 @@ Three parts say **I²C only**, and it is the silicon, not imud:
 
 ## Wiring
 
-Six wires for an I²C part. Physical pin numbers are what a Pi pinout diagram
-prints; BCM numbers go in the config.
+Six wires for an I²C part, and **[Wiring](Wiring)** has them, along with the
+SPI pins, the voltage and pull-up rules, and — the part people get wrong —
+which of your sensor's output pins is the one imud waits on. Find your board on
+**[Breakout boards](Wiring-boards)** for the pad names as silkscreened.
 
-| Breakout | Pi header pin | Pi signal | Notes |
-|---|---|---|---|
-| `VCC` / `3V3` | pin 1 | 3.3 V | see below |
-| `GND` | pin 6 | GND | any GND pin |
-| `SDA` | pin 3 | BCM 2 / SDA1 | |
-| `SCL` | pin 5 | BCM 3 / SCL1 | |
-| `INT` / `DRDY` | pin 11 | BCM 17 | optional — see below |
-| address select | — | — | which level picks which address |
-
-**Voltage.** Every part imud supports is a 3.3 V die, and the Pi's I²C lines
-are **not** 5 V tolerant. Most breakouts carry a regulator and level shifting
-and will accept 5 V on `VCC`, but if you are not certain yours does, use 3.3 V.
-It works either way and cannot damage anything.
-
-**Pull-ups.** None needed — the Pi has 1.8 kΩ on BCM 2 and 3, and most
-breakouts add their own.
+The one thing to settle before you start:
 
 **The interrupt wire is optional but worth doing.** Without it one check
 (`imu.drdy.edges`) is skipped and the reader falls back to a polling timer. The

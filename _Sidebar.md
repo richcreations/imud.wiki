@@ -1,5 +1,10 @@
 **[Home](Home)**
 
+**Hardware**
+- [Wiring](Wiring)
+- [Breakout boards](Wiring-boards)
+- [SparkFun 9DoF](Wiring-SparkFun-9DoF)
+
 **Validating hardware**
 - [The process](Validating-a-driver)
 - [FAQ](FAQ)
