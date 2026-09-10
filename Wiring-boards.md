@@ -134,11 +134,46 @@ it has no external interrupt pin and imud polls it.
 
 ## ICM-42688-P
 
-No breakout from Adafruit or SparkFun. What is in circulation is generic
-modules and the MIKROE 6DOF IMU 14 Click, and pad naming varies between them.
+Neither Adafruit nor SparkFun makes a breakout for this part. What you will
+actually buy is one of the cheap purple modules that fill eBay and AliExpress.
 
-The pin to find is **`INT1`** (the part's pin 4, silkscreened `INT1` or `INT`).
-`INT2` shares its pin with `FSYNC` and is not what imud uses.
+### The generic purple module
+
+Unbranded, several vendors, one layout. The pads:
+
+| Silkscreen | What it is |
+|---|---|
+| `3V3` (sometimes `VCC`) | power — 3.3 V, and these are usually unregulated |
+| `GND` | ground |
+| `SCL` | I²C clock, or SPI clock |
+| `SDA` | I²C data, or SPI data in |
+| `SDO` / `AD0` | address select on I²C — low `0x68`, high `0x69`; SPI data out |
+| `CS` | chip select — **tie to 3V3 for I²C**, or the part stays in SPI mode |
+| `INT` | the part's `INT1` — **`[imu] int_gpio`** |
+| `FSY` | `INT2`/FSYNC, shared pin; unused by imud |
+
+`CS` is the one that catches people: left floating, the part never answers on
+I²C and the probe reads nothing.
+
+These modules vary in what is fitted. Check for pull-ups before assuming
+either way — the Pi's own 1.8 kΩ on BCM 2 and 3 normally carries a short run
+regardless.
+
+### Boards with a published schematic
+
+Worth knowing about, because the purple modules have no documentation at all:
+
+- **MIKROE 6DOF IMU 14 Click** — MIKROE-4237, resold by SparkFun as SEN-18783.
+  A mikroBUS click board rather than a breadboard breakout, but the schematic
+  is published. `INT1` goes to the mikroBUS INT pin, `INT2`/`FSYNC` to PWM.
+- **TDK QCIoT-ICM42688P** — the vendor's own Pmod evaluation board, through
+  the usual distributors.
+- **LogicalEdges ICM-42688-P Ultra-Low Power IMU Breakout** — Tindie and
+  Elecrow, with a Qwiic connector. No pinout published that I could find.
+
+Whatever the board, the pin to find is **`INT1`** — the part's pin 4,
+silkscreened `INT1` or `INT`. `INT2` shares its pin with `FSYNC` and is not
+what imud uses.
 
 ---
 
